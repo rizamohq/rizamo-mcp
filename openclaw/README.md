@@ -1,6 +1,6 @@
 # Rizamo for OpenClaw
 
-Publish and schedule social media posts on Instagram, TikTok, LinkedIn, Facebook, YouTube and Threads, see how they did, and answer comments and messages, from OpenClaw.
+Publish and schedule social media posts on Instagram, TikTok, LinkedIn, Facebook, YouTube, Threads and Google Business Profile, see how they did, and answer comments and messages, from OpenClaw.
 
 This plugin adds Rizamo's remote MCP server (`https://mcp.rizamo.com/mcp`) and the Rizamo skill. Rizamo hosts the server: the plugin holds no code and no keys.
 

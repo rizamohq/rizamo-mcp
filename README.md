@@ -4,7 +4,7 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/rizamohq/rizamo-mcp) [![Rizamo MCP connector](https://glama.ai/mcp/connectors/com.rizamo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rizamo/mcp)
 
-Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn and YouTube from your AI agent, and answer comments and messages.
+Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube and Google Business Profile from your AI agent, and answer comments and messages.
 
 ```text
 https://mcp.rizamo.com/mcp

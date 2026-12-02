@@ -1,8 +1,8 @@
 {
   "name": "rizamo",
   "displayName": "Rizamo",
-  "description": "Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, YouTube and more.",
-  "version": "1.0.0",
+  "description": "Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube and Google Business Profile.",
+  "version": "1.0.1",
   "author": {
     "name": "Rizamo",
     "email": "hi@rizamo.com"

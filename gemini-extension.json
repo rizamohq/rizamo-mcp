@@ -1,7 +1,7 @@
 {
   "name": "rizamo-mcp",
-  "version": "1.0.0",
-  "description": "Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, YouTube and more, and answer comments and messages.",
+  "version": "1.0.1",
+  "description": "Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube and Google Business Profile, and answer comments and messages.",
   "mcpServers": {
     "rizamo": {
       "httpUrl": "https://mcp.rizamo.com/mcp"
