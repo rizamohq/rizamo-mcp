@@ -1,6 +1,6 @@
 # Rizamo
 
-Run your social accounts from Claude. Rizamo publishes and schedules posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube and Google Business Profile, shows how they did, and answers comments and messages.
+Run your social accounts from Claude. Rizamo publishes and schedules posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube, Google Business Profile, X, Bluesky and Telegram, shows how they did, and answers comments and messages.
 
 ## What you can ask for
 
