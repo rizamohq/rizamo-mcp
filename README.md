@@ -4,7 +4,7 @@
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/rizamohq/rizamo-mcp) [![Rizamo MCP connector](https://glama.ai/mcp/connectors/com.rizamo/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.rizamo/mcp)
 
-Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube, Google Business Profile, X, Bluesky and Telegram from your AI agent, and answer comments and messages.
+Publish, schedule and analyze social posts on Instagram, Facebook, TikTok, Threads, LinkedIn, YouTube, Google Business Profile, X, Bluesky, Telegram and Discord from your AI agent, and answer comments and messages.
 
 ```text
 https://mcp.rizamo.com/mcp
@@ -172,6 +172,7 @@ npx skills add rizamohq/rizamo-mcp
 - Read views, reach, engagement and followers for any period against the one before, rank every post, and see who the audience is.
 - Read open comments and messages in one list, reply, hide or delete comments, and send a private message to people who comment a keyword.
 - Make short links that count their clicks.
+- Tell the people who build Rizamo when something fails or is missing.
 
 Your agent shows you what it will do and waits for your yes before it publishes, replies or deletes, unless you ask it to act on its own. You can remove its access at any time in Rizamo.
 
